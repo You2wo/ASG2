@@ -1,0 +1,18 @@
+#1
+#START
+lebar = 3
+panjang = 5
+luas = lebar * panjang
+
+print luas
+#END
+
+
+#2
+#START
+lebar = input lebar
+panjang = input panjang
+
+luas = lebar * panjang
+
+print luas
